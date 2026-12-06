@@ -67,7 +67,7 @@ It's designed to run the official Stockfish 19 build at the Pi's full speed on a
 
 The emulator is the real ChAIpi OS. The same code runs on the device (see [How it works](#how-it-works)), so what you click through here is what the device shows. Moves come from a small demo engine built into the page. The device uses Stockfish 19.
 
-- **Online:** https://ranbo-codez.github.io/chaipi/
+- **Online:** https://ranbo-codez.github.io/ChAIpi/
 - **Offline:** download `chaipi-emulator.html` from the [latest release](../../releases/latest) and double-click it. It's a single file with everything inside.
 - **From this repository:** `python3 tools/build_emulator.py chaipi-emulator.html --inline-fonts`
 
